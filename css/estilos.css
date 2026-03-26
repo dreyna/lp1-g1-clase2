@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(190, 190, 190);
+   /* font-family: "Momo Signature", cursive;*/
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   
+}
+.container{
+    width: 900px;
+    height: 900px;
+  
+}
+.cabecera{
+    background-color: brown;
+    width: 100%;
+    height: 250px;
+}
+.rs{
+    width: 100%;
+    height: 30px;
+    background-color: black;
+}
+h1{ 
+    text-align: center;
+    font-family: "Momo Signature", cursive;
+}
+.menu-principal{
+    width: 100%;
+    height: 50px;
+    background-color: green;
+}
+.principal{
+    width: 100%;
+    height: 500px;
+    background-color: cadetblue;
+}
+footer{
+    width: 100%;
+    height: 100px;
+    background-color: chartreuse;
+}
+ul{
+    display: flex;
+justify-content: space-around;
+}
